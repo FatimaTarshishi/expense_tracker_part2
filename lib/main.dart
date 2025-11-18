@@ -1,14 +1,6 @@
+import 'package:expense_tracker/screens/expenses_app.dart';
 import 'package:flutter/material.dart';
 
 void main() {
-  runApp(ExpenseApp());
-}
-
-class ExpenseApp extends StatelessWidget {
-  const ExpenseApp({super.key});
-
-  @override
-  Widget build(BuildContext context) {
-    return MaterialApp();
-  }
+  runApp(MaterialApp(home: ExpensesApp()));
 }
