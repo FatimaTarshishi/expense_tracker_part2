@@ -1,4 +1,5 @@
 import 'package:expense_tracker/model/expense.dart';
+import 'package:expense_tracker/widgets/expenses_list.dart';
 import 'package:flutter/material.dart';
 
 class ExpensesApp extends StatefulWidget {
@@ -42,13 +43,6 @@ class _ExpensesAppState extends State<ExpensesApp> {
 
   @override
   Widget build(BuildContext context) {
-    return Scaffold(
-      body: Center(
-        child: Column(
-          mainAxisAlignment: MainAxisAlignment.center,
-          children: [Text("data")],
-        ),
-      ),
-    );
+    return Scaffold(body: ExpensesList(expensesList: _registeredExpensesList));
   }
 }

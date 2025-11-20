@@ -1,4 +1,4 @@
-// ignore_for_file: public_member_api_docs, sort_constructors_first
+import 'package:expense_tracker/widgets/expenses_item.dart';
 import 'package:flutter/material.dart';
 
 import 'package:expense_tracker/model/expense.dart';
@@ -12,7 +12,8 @@ class ExpensesList extends StatelessWidget {
   Widget build(BuildContext context) {
     return ListView.builder(
       itemCount: expensesList.length,
-      itemBuilder: (context, index) => Text(expensesList[index].title),
+      itemBuilder: (context, index) =>
+          ExpenseItem(expense: expensesList[index]),
     );
   }
 }
